@@ -1,0 +1,28 @@
+[project]
+name = "acm-mcp-server"
+version = "0.1.0"
+description = "MCP server for IBM FileNet P8 Case Manager REST APIs"
+requires-python = ">=3.10"
+dependencies = [
+  "fastmcp>=2.0,<3",
+  "httpx>=0.27,<1",
+  "pydantic>=2,<3",
+  "pydantic-settings>=2,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "pytest-asyncio>=0.24,<1"]
+
+[project.scripts]
+acm-mcp-server = "filenet_case_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

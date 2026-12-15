@@ -1,0 +1,11 @@
+applications:
+  - name: acm-mcp-server
+    memory: 512M
+    disk_quota: 1G
+    instances: 1
+    buildpacks:
+      - python_buildpack
+    command: python -m filenet_case_mcp.server
+    env:
+      MCP_HOST: 0.0.0.0
+      MCP_PORT: 8080
