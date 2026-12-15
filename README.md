@@ -1,4 +1,4 @@
-# ACM MCP Services
+# ACM MCP Server
 
 MCP (Model Context Protocol) server that exposes the **ACM Case Manager (CASEREST)** and
 **Process Engine (PBPMREST)** REST services as tools that GitHub Copilot (or any MCP client)
